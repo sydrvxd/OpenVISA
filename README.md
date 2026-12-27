@@ -92,7 +92,11 @@ cmake --build build
 
 ## Contributing
 
-PRs welcome! See [CONTRIBUTING.md](docs/CONTRIBUTING.md) for guidelines.
+PRs welcome!
+
+1. Fork the repository and create a branch for your change.
+2. Follow the [build instructions](#building), then run `ctest --output-on-failure` from the `build` directory. For the Windows Release build, use `ctest -C Release --output-on-failure`.
+3. Open a pull request describing the change and how you tested it. For bug fixes, include steps to reproduce the problem and link the issue if one exists.
 
 ## License
 
